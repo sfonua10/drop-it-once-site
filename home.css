@@ -93,6 +93,54 @@
   font-weight: 600;
 }
 
+/* Under the pitch's button: what the free start is, and what it costs after. */
+.pitch .actions {
+  margin-bottom: 16px;
+}
+
+.terms-line {
+  max-width: 520px;
+  font-size: var(--small);
+  color: var(--soft);
+}
+
+/* What a new account can connect today. Said beside the apps, so that nobody pays for one they cannot yet use. */
+.open-today {
+  padding: 16px 0 0;
+  font-size: var(--small);
+  color: var(--soft);
+}
+
+.open-today strong {
+  color: var(--pine);
+}
+
+/* The two prices, large enough to be read first. */
+section ul.prices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 48px;
+  padding-left: 0;
+  margin-bottom: 24px;
+  list-style: none;
+  color: var(--soft);
+}
+
+section ul.prices > li + li {
+  margin-top: 0;
+}
+
+.prices strong {
+  margin-right: 4px;
+  font: 700 clamp(40px, 5vw, 56px) / 1 var(--display);
+  letter-spacing: -0.02em;
+  color: var(--pine);
+}
+
+.more .actions {
+  margin-top: 32px;
+}
+
 /* One video on the left, its four posts on the right. */
 
 .fan {

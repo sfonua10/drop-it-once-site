@@ -35,22 +35,25 @@
       <header class="top">
         <a class="name" href="./"><img src="icon-180.png" alt="" width="36" height="36" />Drop It Once</a>
         <nav aria-label="Pages">
+          <a href="pricing.html">Pricing</a>
           <a href="privacy.html" aria-current="page">Privacy</a>
           <a href="delete-data.html">Delete your data</a>
+          <a href="https://app.dropitonce.com/">Sign in</a>
         </nav>
       </header>
 
       <main>
         <h1>Privacy</h1>
-        <p class="dated">Last updated 27 December 2026</p>
+        <p class="dated">Last updated 28 December 2026</p>
+        <p class="soon"><strong>Opening soon.</strong> New accounts cannot post yet. This page will say when they can.</p>
 
         <div class="short">
           <h2>The short version</h2>
           <ul>
-            <li>Drop It Once comes two ways: an app on your own computer, and an online version at app.dropitonce.com, which is open by invitation for now.</li>
-            <li>On your own computer, your sign-ins, videos and captions stay on your computer and nowhere else.</li>
-            <li>Online, your sign-in keys, your list of posts and your settings are kept for you on the server. A video is kept for a short time: about three days, or until a post you set for later has gone out.</li>
-            <li>Either way there is no advertising, nothing is sold, and a video is posted only to the apps you picked.</li>
+            <li>Drop It Once is an online app at app.dropitonce.com. This page says what it keeps, where, and for how long.</li>
+            <li>Your sign-in keys, your list of posts and your settings are kept for you on the server. A video is kept for a short time: about three days, or until a post you set for later has gone out.</li>
+            <li>If you choose a plan, Stripe takes the payment on its own page. Drop It Once never sees your card.</li>
+            <li>There is no advertising, nothing is sold, and a video is posted only to the apps you picked.</li>
           </ul>
         </div>
 
@@ -62,12 +65,12 @@
             For TikTok it gets the file and the caption ready and you post there yourself.
           </p>
           <p>
-            It runs in two places. One is an app on your own computer. The other is the online version, at
-            <a href="https://app.dropitonce.com/">app.dropitonce.com</a>, which you sign in to. The online version
-            is open by invitation for now: anyone can make a sign-in there, but only invited accounts can use it.
+            It is made and run by Deseret Code Studios LLC, at
+            <a href="https://app.dropitonce.com/">app.dropitonce.com</a>, which you sign in to. The first three drops
+            are free, and after that it is paid for (<a href="pricing.html">Pricing</a>).
           </p>
           <p>
-            This page describes both as they are on the date above. Until 25 December 2026 the app was called
+            This page describes it as it is on the date above. Until 25 December 2026 the app was called
             Post All, and a company you connected it to may still list it under that name.
           </p>
         </section>
@@ -81,7 +84,7 @@
           </p>
           <ul>
             <li><strong>YouTube:</strong> your channel's name, handle and number.</li>
-            <li><strong>Facebook:</strong> the name and number of the Page you ticked, and a key for posting to that Page.</li>
+            <li><strong>Facebook:</strong> the name and number of the Page you ticked, a key for posting to that Page, and a key for your own Facebook sign-in, used to upload videos that are not Reels.</li>
             <li><strong>Instagram:</strong> the username and number of the Instagram account linked to that Page.</li>
             <li><strong>X:</strong> your handle and account number.</li>
           </ul>
@@ -96,53 +99,9 @@
 
         <section>
           <div class="no" aria-hidden="true">03</div>
-          <h2>On your own computer: where it is kept</h2>
-          <p>In the <code>data</code> folder inside the app's folder:</p>
-          <ul>
-            <li>the sign-in keys, in a file that only your own user account on the computer can read;</li>
-            <li>a list of what you posted: the captions, the time, and the link to each post;</li>
-            <li>your settings, such as the line about your account if you wrote one;</li>
-            <li>
-              a working copy of each video you drop in. Copies are cleared after about three days, unless a post is
-              still waiting to go out. Your original files are never changed.
-            </li>
-          </ul>
+          <h2>Signing in</h2>
           <p>
-            None of this is sent to the people who make Drop It Once. The app on your computer has no account, no
-            tracking, no advertising and no usage statistics.
-          </p>
-        </section>
-
-        <section>
-          <div class="no" aria-hidden="true">04</div>
-          <h2>On your own computer: what leaves it</h2>
-          <ul>
-            <li>
-              <strong>When you press Post:</strong> the video, its caption and title, and the AI label if you ticked it,
-              go to each app you chose, using the key from your sign-in. What each company then does with them is
-              covered by that company's own policy. Nothing is sent to TikTok.
-            </li>
-            <li>
-              <strong>If you turn on the caption writer</strong> by adding your own Claude key: a few still frames from
-              the video, your one-line description and the line about your account are sent to Anthropic, which writes
-              the captions. With no key, nothing is sent.
-            </li>
-            <li>
-              <strong>If you turn on the posting service Zernio</strong> by adding its key: your video and captions go
-              through that service instead. It is off unless you add the key.
-            </li>
-            <li>
-              <strong>When the app's page opens:</strong> your browser fetches the app's typefaces from Google Fonts.
-            </li>
-          </ul>
-          <p>Nothing else leaves your computer.</p>
-        </section>
-
-        <section>
-          <div class="no" aria-hidden="true">05</div>
-          <h2>Online: signing in</h2>
-          <p>
-            The online version asks you to sign in, with Google or with an email address and password. The sign-in
+            Drop It Once asks you to sign in, with Google or with an email address and password. The sign-in
             is run by <a href="https://clerk.com/legal/privacy">Clerk</a>, a company that does this for many sites.
             Clerk keeps your email address, your password if you set one, and your name and picture if you sign in
             with Google.
@@ -153,20 +112,21 @@
             in and to keep robots out. The longest of them lasts about thirteen months.
           </p>
           <p>
-            Drop It Once's own server is told only an account number for you. It does not store your email address
-            or your name, and it never sees your password.
+            The server that posts for you is told only an account number for you. It does not store your email
+            address or your name, and it never sees your password. If you choose a plan, your email address and
+            name are used for the payment: see "Paying and free drops", below.
           </p>
           <p>
             Drop It Once itself sets one cookie: when you press Connect, a cookie lasting ten minutes makes sure the
-            sign-in comes back to the browser that started it. There are no advertising cookies.
+            sign-in comes back to the browser that started it. It also keeps two short notes in your browser until you close the tab, so the page can tell you what just happened. There are no advertising cookies.
           </p>
         </section>
 
         <section>
-          <div class="no" aria-hidden="true">06</div>
-          <h2>Online: what is kept, and where</h2>
+          <div class="no" aria-hidden="true">04</div>
+          <h2>What is kept, and where</h2>
           <p>
-            The online version runs on <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>'s servers.
+            Drop It Once runs on <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a>'s servers.
             Each account has a store of its own there, which no other account can read. Whoever runs Drop It Once
             can reach what is stored, as with any online service. It holds:
           </p>
@@ -174,27 +134,31 @@
             <li>
               <strong>Your sign-in keys</strong> for YouTube, Facebook, Instagram and X, with the account details
               listed above. They are encrypted before they are stored, they are never sent to your browser, and
-              they stay until you press Disconnect.
+              they stay until you press Disconnect or Delete everything kept here, or the company ends the sign-in.
             </li>
             <li>
               <strong>A list of what you posted:</strong> the caption, title, tags and YouTube category for each
               app, the time, the video's file name, the cover you chose (its moment in the video, or your
               picture's file name), whether you marked it as made with AI, and for each app the link to the post
-              or a note of what went wrong. The newest 200 are kept.
+              or a note of what went wrong. At most the newest 200 are kept.
             </li>
             <li><strong>Your settings,</strong> such as the line about your account if you wrote one.</li>
             <li>
               <strong>Your video, for a short time,</strong> with a note of its file name, length and shape. It is
               removed when you start over with another video, and otherwise about three days after you dropped it
               in. A video for a post that is going out, or that you set for a later time, is kept until that post
-              has gone. A cover picture you chose is kept and removed with its video. If the app could not use a
+              has gone. On the free start at most five videos are kept, so an older one that no post needs can go sooner. A cover picture you chose is kept and removed with its video. If the app could not use a
               video, the note about it can stay after the video itself is gone.
             </li>
             <li>
               <strong>A working note while a post goes out:</strong> its captions and the numbers each app hands
               back, encrypted like the keys. It is cleared the next time the app has work to do for you, a day
-              or more after the post is finished. If you never come back, it stays until you ask for it to be
-              deleted.
+              or more after the post is finished. If you never come back, it stays until you delete what is kept
+              in your store.
+            </li>
+            <li>
+              <strong>The date your plan runs to,</strong> if you have one. It is how a post you set for later can
+              still go out with no page open.
             </li>
           </ul>
           <p>
@@ -213,8 +177,8 @@
         </section>
 
         <section>
-          <div class="no" aria-hidden="true">07</div>
-          <h2>Online: what is sent, and to whom</h2>
+          <div class="no" aria-hidden="true">05</div>
+          <h2>What is sent, and to whom</h2>
           <ul>
             <li>
               <strong>When you press Post:</strong> the video, its caption, title, tags and category, the cover if
@@ -227,8 +191,7 @@
               includes your Drop It Once account number, so the sign-in can be matched to you when you come back.
             </li>
             <li>
-              <strong>The caption writer is switched off online.</strong> Nothing is sent to Anthropic or to any
-              other AI service, and no frames are taken from your video on the server.
+              <strong>No AI service is used.</strong> Nothing is sent to one, and no frames are taken from your video on the server.
             </li>
             <li>
               <strong>When the page opens:</strong> the page, its typefaces and its code come from Drop It Once's
@@ -236,11 +199,38 @@
               is loaded.
             </li>
           </ul>
-          <p>Your data is not sold and not shared with anyone else.</p>
+          <p>
+            These public pages at dropitonce.com are served by <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>, which sees your IP address when you read them.
+          </p>
+          <p>Your data is not sold, and it is shared with nobody but the companies named on this page.</p>
         </section>
 
         <section>
-          <div class="no" aria-hidden="true">08</div>
+          <div class="no" aria-hidden="true">06</div>
+          <h2>Paying and free drops</h2>
+          <p>
+            Your first three drops are free and no card is asked for. To keep count of them, Drop It Once keeps a
+            scrambled form of your account number, and of the number each app gives the account you connect, beside
+            the posts that were counted and when. It has no name in it, and is used only to recognise the same account if it is connected again. It is kept
+            apart from your own store, so that deleting your store does not start the count again.
+          </p>
+          <p>
+            If you choose a plan, you pay on a page run by <a href="https://stripe.com/privacy">Stripe</a>. Your
+            card is typed into Stripe's page and goes to Stripe only: Drop It Once never sees it and does not store
+            it. To open that page, Drop It Once gives Stripe your account number, and your email address and name
+            if your sign-in carries them.
+          </p>
+          <p>
+            What Stripe reports back is kept in a database run by <a href="https://www.convex.dev/legal/privacy">Convex</a>:
+            your customer number at Stripe, your email address and name, the state of your plan and the date it
+            runs to, and the amount, date and state of each payment and invoice. Nothing is kept there about you
+            until you open a checkout. Each time you open the app, its server asks that database whether your
+            account has a plan, using your own sign-in. The question leaves nothing behind.
+          </p>
+        </section>
+
+        <section>
+          <div class="no" aria-hidden="true">07</div>
           <h2>YouTube</h2>
           <p>
             Drop It Once uses YouTube API Services to upload your video to your channel. By posting to YouTube with Drop It Once
@@ -249,37 +239,42 @@
             <a href="https://www.google.com/policies/privacy">google.com/policies/privacy</a>.
           </p>
           <p>
-            What Drop It Once receives from Google is used only to show you which channel is connected and to upload your
-            videos. You can take away Drop It Once's access at any time on
+            What Drop It Once receives from Google is used to show you which channel is connected, to upload your
+            videos and set their covers, and, on the free start, to count your free drops against that channel (see
+            "Paying and free drops"). Drop It Once's use of information received from Google APIs will adhere to the
+            <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+            including the Limited Use requirements. You can take away Drop It Once's access at any time on
             <a href="https://security.google.com/settings/security/permissions">Google's security settings page</a>.
           </p>
         </section>
 
         <section>
-          <div class="no" aria-hidden="true">09</div>
+          <div class="no" aria-hidden="true">08</div>
           <h2>Deleting your data</h2>
           <p>
-            On your own computer you can delete all of it yourself. Online, you can disconnect each app yourself,
-            and everything else is deleted when you ask. <a href="delete-data.html">Delete your data</a> gives the
+            You can disconnect each app and
+            delete everything kept in your store yourself. Your sign-in to Drop It Once and the record of what you
+            paid are deleted when you ask, within 7 days, except what the law makes us keep. Stripe keeps its own record of
+            payments. The count of your free drops stays, beside a scrambled mark made from your account numbers. <a href="delete-data.html">Delete your data</a> gives the
             steps, and how to take away Drop It Once's permission at each company.
           </p>
         </section>
 
         <section>
-          <div class="no" aria-hidden="true">10</div>
+          <div class="no" aria-hidden="true">09</div>
           <h2>Children</h2>
           <p>Drop It Once is not made for children under 13, and each of the apps it posts to has its own age rules.</p>
         </section>
 
         <section>
-          <div class="no" aria-hidden="true">11</div>
+          <div class="no" aria-hidden="true">10</div>
           <h2>Changes and questions</h2>
           <p>If this page changes, the date at the top changes with it.</p>
-          <p>Questions about this page: ask on <a href="https://github.com/sfonua10/post-all-site/issues">the site's public page on GitHub</a>.</p>
+          <p>Questions about this page: write to <a href="mailto:admin@deseretcodestudios.com">admin@deseretcodestudios.com</a>.</p>
         </section>
       </main>
 
-      <footer>Drop It Once · <a href="privacy.html">Privacy</a> · <a href="delete-data.html">Delete your data</a></footer>
+      <footer>Drop It Once, by Deseret Code Studios LLC · <a href="pricing.html">Pricing</a> · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="delete-data.html">Delete your data</a></footer>
     </div>
   </body>
 </html>
